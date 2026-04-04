@@ -13,6 +13,9 @@ __pycache__/
 .aws/
 .env
 terraform.tfvars
+Terraform/my-ssh-key
+Terraform/my-ssh-key.pub
+
 
 # Distribution / packaging
 .Python
