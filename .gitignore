@@ -4,7 +4,15 @@ __pycache__/
 *$py.class
 
 # C extensions
+.terraform
+*.tfstate
+*.tfstate.backup
 *.so
+*.pem
+*.key
+.aws/
+.env
+terraform.tfvars
 
 # Distribution / packaging
 .Python

@@ -1,0 +1,34 @@
+Storage Commands
+-------------------------------------
+- lsblk → List block devices and hierarchy.
+- fdisk -l → Show partitions on all disks.
+- parted /dev/sdX → Advanced partition management tool.
+- mkfs.ext4 /dev/sdXn → Format partition with ext4 filesystem.
+- mount /dev/sdXn /mnt/data → Mount filesystem to directory.
+- umount /mnt/data → Unmount filesystem.
+- pvcreate /dev/sdX → Initialize physical volume for LVM.
+- vgcreate vg_data /dev/sdX → Create volume group.
+- lvcreate -n lv_storage -L 50G vg_data → Create logical volume.
+- lvextend -L +10G /dev/vg_data/lv_storage → Extend logical volume size.
+- resize2fs /dev/vg_data/lv_storage → Resize ext4 filesystem after LV extension
+- /etc/fstab Permanent mounting command
+
+
+Monitoring & Troubleshooting
+-------------------------------------
+- df -h → Show disk usage in human-readable format.
+- du -sh * → Show directory sizes in current path.
+- iostat → Monitor I/O performance of devices.
+- ls -i → Display inode numbers to check inode usage.
+- free -h 
+
+
+When debugging a network issue:
+-------------------------------------
+ip addr → Check IP
+ping → Test connectivity
+traceroute → Find where it fails
+dig → Verify DNS
+ss -tulnp → Check service
+tcpdump → Deep inspect packets
+
